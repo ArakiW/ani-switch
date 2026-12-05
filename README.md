@@ -1,6 +1,6 @@
 # ani-switch
 
-[![Ko-fi](https://img.shields.io/badge/Ko--fi-Buy%20me%20a%20Cola-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/arakiw)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-请我喝冰可乐%20%7C%20Buy%20me%20a%20Cold%20Cola-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/arakiw)
 
 **Nintendo Switch 上的 Bangumi（番组计划）/ 番剧客户端**  
 本仓库是 [open-ani/animeko](https://github.com/open-ani/animeko) 的 Switch 移植（**从零重写**，不是 source recompile）。UI 与平台层复用 [xfangfang/wiliwili](https://github.com/xfangfang/wiliwili) 的 borealis / mpv 等组件。
